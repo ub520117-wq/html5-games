@@ -2,7 +2,7 @@
 
 Free HTML5 browser games — 108 playable games, no download, no sign-up.
 
-Live site: https://html5-games-six.vercel.app/
+Live site: https://www.furrytips.online/
 
 ## Structure (multi-page static site)
 
