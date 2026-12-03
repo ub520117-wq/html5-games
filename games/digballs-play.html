@@ -185,7 +185,8 @@
 
       <p class="hint">Drag your finger or mouse through the soil to dig tunnels.
         Guide every <b class="s">silver ball</b> into the silver cup (left) and every
-        <b class="g">gold ball</b> into the gold cup (right). A ball in the wrong cup — or missing the cups — ends the level.</p>
+        <b class="g">gold ball</b> into the gold cup (right). A ball in the wrong cup — or missing the cups — ends the level.
+        There are <b>12 levels</b> — each one adds more pockets, more balls, and more mixed colours than the last.</p>
     </div>
 
     <script>
@@ -255,6 +256,93 @@
             { x: 140, y: 300, colors: [S, G, G, S, G] },
             { x: 292, y: 308, colors: [G, S, S, G, S] },
             { x: 210, y: 392, colors: rep(G, 3).concat(rep(S, 3)) }
+          ]
+        },
+        { // Level 6 — cross-over: gold sits on the silver side, silver on the gold side
+          pockets: [
+            { x: 78,  y: 96,  colors: rep(G, 5) },
+            { x: 342, y: 96,  colors: rep(S, 5) },
+            { x: 210, y: 178, colors: [G, S, G, S, G, S] },
+            { x: 88,  y: 272, colors: [S, G, S, G, S] },
+            { x: 332, y: 272, colors: [G, S, G, S, G] },
+            { x: 148, y: 372, colors: [G, G, S, S, G] },
+            { x: 276, y: 372, colors: [S, S, G, G, S] }
+          ]
+        },
+        { // Level 7 — six-ball pockets, everything mixed
+          pockets: [
+            { x: 74,  y: 92,  colors: rep(G, 6) },
+            { x: 346, y: 92,  colors: rep(S, 6) },
+            { x: 210, y: 168, colors: [S, G, S, G, S, G] },
+            { x: 116, y: 262, colors: [G, S, G, G, S, G] },
+            { x: 304, y: 262, colors: [S, G, S, S, G, S] },
+            { x: 210, y: 356, colors: [G, S, S, G, S, G] },
+            { x: 82,  y: 380, colors: rep(S, 4) },
+            { x: 338, y: 380, colors: rep(G, 4) }
+          ]
+        },
+        { // Level 8 — dense grid, pure clusters buried deep on the wrong sides
+          pockets: [
+            { x: 76,  y: 90,  colors: [G, S, G, S, G] },
+            { x: 210, y: 90,  colors: [S, G, S, G, S] },
+            { x: 344, y: 90,  colors: [G, S, G, S, G] },
+            { x: 140, y: 196, colors: [S, S, G, S, G, S] },
+            { x: 282, y: 196, colors: [G, G, S, G, S, G] },
+            { x: 76,  y: 300, colors: rep(S, 5) },
+            { x: 344, y: 300, colors: rep(G, 5) },
+            { x: 210, y: 382, colors: [G, S, G, S, G, S] }
+          ]
+        },
+        { // Level 9 — deep pockets close to the cups, heavy mixing
+          pockets: [
+            { x: 210, y: 84,  colors: [G, G, S, G, S, G] },
+            { x: 74,  y: 168, colors: [S, G, S, S, G] },
+            { x: 346, y: 168, colors: [G, S, G, G, S] },
+            { x: 140, y: 268, colors: [G, S, G, S, G, S] },
+            { x: 284, y: 268, colors: [S, G, S, G, S, G] },
+            { x: 84,  y: 372, colors: [G, G, G, S, G] },
+            { x: 210, y: 388, colors: [S, G, S, G, S] },
+            { x: 336, y: 372, colors: [S, S, S, G, S] }
+          ]
+        },
+        { // Level 10 — nine pockets, full cross-over at the top
+          pockets: [
+            { x: 68,  y: 88,  colors: rep(S, 6) },
+            { x: 352, y: 88,  colors: rep(G, 6) },
+            { x: 140, y: 172, colors: [G, S, G, S, G, S] },
+            { x: 282, y: 172, colors: [S, G, S, G, S, G] },
+            { x: 210, y: 252, colors: [G, G, S, S, G, S] },
+            { x: 76,  y: 330, colors: [S, G, G, S, G, S] },
+            { x: 344, y: 330, colors: [G, S, S, G, S, G] },
+            { x: 140, y: 392, colors: rep(G, 5) },
+            { x: 284, y: 392, colors: rep(S, 5) }
+          ]
+        },
+        { // Level 11 — nine pockets, no pure clusters except at the very bottom
+          pockets: [
+            { x: 96,  y: 84,  colors: [G, S, G, G, S, G] },
+            { x: 324, y: 84,  colors: [S, G, S, S, G, S] },
+            { x: 210, y: 150, colors: [G, S, G, S, G, S] },
+            { x: 68,  y: 232, colors: [S, S, G, S, G, S] },
+            { x: 352, y: 232, colors: [G, G, S, G, S, G] },
+            { x: 140, y: 318, colors: [G, S, S, G, G, S] },
+            { x: 282, y: 318, colors: [S, G, G, S, S, G] },
+            { x: 96,  y: 392, colors: rep(G, 5) },
+            { x: 324, y: 392, colors: rep(S, 5) }
+          ]
+        },
+        { // Level 12 — the finale: ten pockets, sixty balls, all mixed
+          pockets: [
+            { x: 72,  y: 86,  colors: [G, G, S, G, S, G] },
+            { x: 210, y: 80,  colors: [S, G, S, G, S, G] },
+            { x: 348, y: 86,  colors: [S, S, G, S, G, S] },
+            { x: 130, y: 178, colors: [G, S, G, S, G, S] },
+            { x: 292, y: 178, colors: [S, G, S, G, S, G] },
+            { x: 72,  y: 272, colors: [S, G, S, G, G, S] },
+            { x: 348, y: 272, colors: [G, S, G, S, S, G] },
+            { x: 140, y: 362, colors: [G, S, G, G, S, G] },
+            { x: 282, y: 362, colors: [S, G, S, S, G, S] },
+            { x: 210, y: 398, colors: [G, S, G, S, G, S] }
           ]
         }
       ];
