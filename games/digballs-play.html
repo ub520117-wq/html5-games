@@ -351,7 +351,7 @@
       // ---------- Canvas setup ----------
       var canvas = document.getElementById("game");
       var ctx = canvas.getContext("2d");
-      var DPR = Math.min(window.devicePixelRatio || 1, 2);
+      var DPR = Math.min(3, 1280 / H); // HD supersample: long side ~1280px
       canvas.width = W * DPR; canvas.height = H * DPR;
       ctx.scale(DPR, DPR);
 
@@ -422,6 +422,9 @@
         c.strokeStyle = "rgba(80,45,10,0.6)";
         c.lineWidth = 2;
         c.strokeRect(FRAME - 1, FRAME - 1, W - FRAME * 2 + 2, H - FRAME * 2 + 2);
+        c.strokeStyle = "rgba(255,236,200,0.40)";
+        c.lineWidth = 1.5;
+        c.strokeRect(FRAME - 4, FRAME - 4, W - (FRAME - 4) * 2, H - (FRAME - 4) * 2);
         // Cup labels
         c.font = "800 12px 'Trebuchet MS', sans-serif";
         c.textAlign = "center";
@@ -445,8 +448,9 @@
         sctx.globalCompositeOperation = "source-over";
         sctx.clearRect(0, 0, W, H);
         var g = sctx.createLinearGradient(0, SOIL.y, 0, SOIL.y + SOIL.h);
-        g.addColorStop(0, "#5a3a1e");
-        g.addColorStop(1, "#472a12");
+        g.addColorStop(0, "#6b4423");
+        g.addColorStop(0.5, "#54341a");
+        g.addColorStop(1, "#38200e");
         sctx.fillStyle = g;
         sctx.fillRect(SOIL.x, SOIL.y, SOIL.w, SOIL.h);
         seed = 987654;
@@ -466,6 +470,16 @@
           sctx.arc(px, py, 1.6 + rnd() * 1.6, 0, Math.PI * 2);
           sctx.fill();
         }
+        // soft inner shadow along the soil edges for depth
+        var shT = sctx.createLinearGradient(0, SOIL.y, 0, SOIL.y + 30);
+        shT.addColorStop(0, "rgba(0,0,0,0.38)"); shT.addColorStop(1, "rgba(0,0,0,0)");
+        sctx.fillStyle = shT; sctx.fillRect(SOIL.x, SOIL.y, SOIL.w, 30);
+        var shL = sctx.createLinearGradient(SOIL.x, 0, SOIL.x + 22, 0);
+        shL.addColorStop(0, "rgba(0,0,0,0.30)"); shL.addColorStop(1, "rgba(0,0,0,0)");
+        sctx.fillStyle = shL; sctx.fillRect(SOIL.x, SOIL.y, 22, SOIL.h);
+        var shR = sctx.createLinearGradient(SOIL.x + SOIL.w, 0, SOIL.x + SOIL.w - 22, 0);
+        shR.addColorStop(0, "rgba(0,0,0,0.30)"); shR.addColorStop(1, "rgba(0,0,0,0)");
+        sctx.fillStyle = shR; sctx.fillRect(SOIL.x + SOIL.w - 22, SOIL.y, 22, SOIL.h);
         // grid: soil region solid
         grid.fill(0);
         for (var cy = 0; cy < ROWS; cy++) {
