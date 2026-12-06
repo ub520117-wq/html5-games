@@ -72,6 +72,12 @@
   <div><h4>Site</h4><a href="/how-to-play.html">How to Play</a><a href="/faq.html">FAQ</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a><a href="/dmca.html">Copyright &amp; DMCA</a></div>
 </div></footer>
 <script src="/assets/games.js"></script>
-<script>openGame('digballs', true);</script>
+<script>
+  // games.js auto-boots Snake into #stage on load, wiping the iframe above.
+  // Stop that loop and restore the Dig Balls iframe so Dig Balls actually plays.
+  try { if (typeof cleanup === 'function') cleanup(); } catch (e) {}
+  document.getElementById('stage').innerHTML = '<iframe src="/games/digballs-play.html" title="Dig Balls — Sort Puzzle" style="width:100%;max-width:470px;height:790px;border:0;border-radius:12px;display:block;margin:0 auto;background:#2b1a10" loading="lazy"></iframe>';
+  openGame('digballs', true);
+</script>
 </body>
 </html>
