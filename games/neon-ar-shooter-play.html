@@ -20,7 +20,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:#05070f;font-family:
 #screen h1{font-size:clamp(36px,9vw,64px);font-weight:900;letter-spacing:2px;color:#00e5ff;text-shadow:0 0 18px #00b0ff,0 0 46px #2979ff}
 #screen h1 span{color:#ff4081;text-shadow:0 0 18px #ff1744}
 #screen p{margin:14px 0 6px;font-size:16px;line-height:1.5;color:#dbeafe;max-width:460px}
-.btn{margin-top:18px;padding:16px 30px;font-size:18px;font-weight:900;letter-spacing:1px;border:0;border-radius:16px;cursor:pointer;color:#fff;background:linear-gradient(180deg,#00c853,#009624);box-shadow:0 6px 22px rgba(0,200,83,.45)}
+.btn{margin-top:18px;padding:22px 34px;font-size:22px;width:min(92vw,460px);font-weight:900;letter-spacing:1px;border:0;border-radius:16px;cursor:pointer;color:#fff;background:linear-gradient(180deg,#00c853,#009624);box-shadow:0 6px 22px rgba(0,200,83,.45)}
 .btn.alt{background:linear-gradient(180deg,#2979ff,#1565c0);box-shadow:0 6px 22px rgba(41,121,255,.45)}
 #banner{position:absolute;top:26%;left:0;right:0;text-align:center;font-size:clamp(30px,8vw,54px);font-weight:900;letter-spacing:3px;color:#ffea00;text-shadow:0 0 22px #ff9100,0 3px 8px #000;opacity:0;pointer-events:none;z-index:7;transition:opacity .25s}
 #dmg{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 120px 40px rgba(255,0,0,.85);opacity:0;z-index:4;transition:opacity .12s}
@@ -39,9 +39,9 @@ html,body{width:100%;height:100%;overflow:hidden;background:#05070f;font-family:
 <button id="fire">FIRE</button>
 <div id="screen">
  <h1>NEON <span>AR</span> SHOOTER</h1>
- <p>🤖 Robot enemies invade your real world!<br>Point your phone, aim the crosshair and tap <b>FIRE</b> — or tap an enemy directly. Survive every wave!</p>
+ <p>🤖 Robot enemies invade your real world!<br><b>Your room is the battlefield.</b> Enable rear camera, move phone to aim, tap <b>FIRE</b> — or tap an enemy directly. Survive every wave!</p>
  <button class="btn" id="camBtn">📷 ENABLE CAMERA &amp; PLAY</button>
- <button class="btn alt" id="noCamBtn">▶ PLAY WITHOUT CAMERA</button>
+ <button class="btn alt" id="noCamBtn" style="font-size:14px;padding:12px;width:auto;opacity:.85">Camera denied? Play fallback mode</button>
  <p style="font-size:13px;color:#93c5fd">Camera stays on your device — nothing is recorded or uploaded.</p>
 </div>
 </div>
@@ -70,11 +70,12 @@ async function start(withCam){
 }
 function startWave(){toSpawn=4+wave*2;spawnT=0;banner('⚔ WAVE '+wave);snd(440,.25,'sawtooth',.1,880);}
 function spawn(){
- const side=Math.random()<.5?-1:1;
- const x=W/2+side*(W*.32+Math.random()*W*.25), y=H*(.34+Math.random()*.3);
+ const depth=Math.random(); // 0 far,1 near
+ const ts=.45+depth*1.05, floorY=H*(.52+depth*.34);
+ const x=W*(.12+Math.random()*.76);
  const tough=wave>=3&&Math.random()<.25;
- enemies.push({x,y,tx:W/2+(Math.random()-.5)*W*.55,ty:H*(.42+Math.random()*.22),s:.35,ts:.9+Math.random()*.5+(tough?.35:0),
-  hp:tough?3:(wave>=2&&Math.random()<.4?2:1),maxhp:tough?3:2,tough,ph:Math.random()*6.28,shoot:1.6+Math.random()*2.2,flash:0,dead:0});
+ const maxhp=tough?4:(depth>.65?3:2);
+ enemies.push({x:x+(Math.random()<.5?-W*.3:W*.3),y:floorY-80*ts,tx:x,ty:floorY-80*ts,s:ts*.55,ts,depth,hp:maxhp,maxhp,tough,ph:Math.random()*6.28,shoot:1.8+Math.random()*2.4,flash:0,dead:0});
 }
 function burst(x,y,col,n,sp){for(let i=0;i<n;i++){const a=Math.random()*6.28,v=(Math.random()*.7+.3)*(sp||260);parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-60,life:.55,col,r:2+Math.random()*4});}}
 function shootAt(x,y){
@@ -143,18 +144,33 @@ function drawRobot(e,t){
  ctx.fillStyle='#ffea00';ctx.beginPath();ctx.arc(0,-106,5,0,6.29);ctx.fill();
  ctx.restore();
  // hp pips
- if(!e.dead&&e.hp<e.maxhp){ctx.fillStyle='rgba(0,0,0,.5)';ctx.fillRect(x-26*s,y-122*s,52*s,7);
+ if(!e.dead){ctx.fillStyle='rgba(0,0,0,.5)';ctx.fillRect(x-26*s,y-122*s,52*s,7);
   ctx.fillStyle='#00e676';ctx.fillRect(x-26*s,y-122*s,52*s*(e.hp/e.maxhp),7);}
 }
 function drawGun(t){
- const gx=W/2,gy=H+10,recoil=flash*14;
- ctx.save();ctx.translate(gx,gy+recoil);
- ctx.fillStyle='#141a26';ctx.beginPath();ctx.moveTo(-34,0);ctx.lineTo(-20,-118);ctx.lineTo(20,-118);ctx.lineTo(38,0);ctx.closePath();ctx.fill();
- ctx.fillStyle='#232d42';ctx.fillRect(-13,-168,26,58);
- ctx.fillStyle='#00e5ff';ctx.fillRect(-13,-150,26,6);ctx.fillRect(-20,-96,40,6);
- ctx.fillStyle='#0a0f1e';ctx.beginPath();ctx.arc(0,-128,9,0,6.29);ctx.fill();ctx.strokeStyle='#00e5ff';ctx.lineWidth=2;ctx.stroke();
- if(flash>0){ctx.fillStyle='rgba(255,234,0,'+flash+')';ctx.shadowColor='#ff9100';ctx.shadowBlur=34;
-  ctx.beginPath();const my=-176;for(let i=0;i<8;i++){const a=i/8*6.28,r=i%2?16:44;ctx.lineTo(Math.cos(a)*r,my+Math.sin(a)*r);}ctx.closePath();ctx.fill();}
+ const swayX=(aim.x-W/2)*.06+Math.sin(t*1.7)*4, swayY=(aim.y-H/2)*.03+Math.cos(t*2.1)*3;
+ const gx=W/2+swayX, gy=H+26+swayY, recoil=flash*22;
+ ctx.save();ctx.translate(gx,gy+recoil);ctx.rotate((aim.x-W/2)/W*.08);
+ ctx.shadowColor='rgba(0,0,0,.65)';ctx.shadowBlur=18;ctx.shadowOffsetY=8;
+ // stock / receiver perspective rifle
+ let g=ctx.createLinearGradient(-60,0,60,0);g.addColorStop(0,'#0b0f16');g.addColorStop(.45,'#39424f');g.addColorStop(.55,'#151b24');g.addColorStop(1,'#05080d');
+ ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(-58,30);ctx.lineTo(-34,-92);ctx.lineTo(-18,-150);ctx.lineTo(18,-150);ctx.lineTo(36,-92);ctx.lineTo(62,30);ctx.closePath();ctx.fill();
+ // barrel + handguard rails
+ ctx.fillStyle='#202833';ctx.fillRect(-15,-238,30,96);
+ ctx.fillStyle='#0d121a';for(let i=0;i<6;i++)ctx.fillRect(-18,-228+i*15,36,6);
+ ctx.fillStyle='#4b5868';ctx.fillRect(-5,-262,10,30);ctx.fillRect(-14,-244,28,10);
+ // sight / red dot
+ ctx.fillStyle='#111722';ctx.beginPath();ctx.roundRect(-24,-196,48,42,8);ctx.fill();ctx.strokeStyle='#5b6b7d';ctx.lineWidth=2;ctx.stroke();
+ ctx.fillStyle='rgba(120,200,255,.35)';ctx.beginPath();ctx.arc(0,-175,14,0,6.29);ctx.fill();
+ ctx.fillStyle='#ff1744';ctx.shadowColor='#ff1744';ctx.shadowBlur=10;ctx.beginPath();ctx.arc(0,-175,3.5,0,6.29);ctx.fill();ctx.shadowBlur=0;
+ // magazine + grip + accents
+ ctx.fillStyle='#161d28';ctx.beginPath();ctx.moveTo(-26,-58);ctx.lineTo(8,-58);ctx.lineTo(20,26);ctx.lineTo(-12,30);ctx.closePath();ctx.fill();
+ ctx.strokeStyle='rgba(0,229,255,.85)';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-30,-92);ctx.lineTo(32,-92);ctx.stroke();
+ ctx.fillStyle='#00e5ff';ctx.fillRect(-3,-140,6,34);
+ ctx.shadowBlur=0;
+ if(flash>0){ctx.fillStyle='rgba(255,234,0,'+flash+')';ctx.shadowColor='#ff9100';ctx.shadowBlur=42;
+  ctx.beginPath();const my=-272;for(let i=0;i<10;i++){const a=i/10*6.28,r=i%2?18:58;ctx.lineTo(Math.cos(a)*r,my+Math.sin(a)*r);}ctx.closePath();ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,'+flash+')';ctx.beginPath();ctx.arc(0,my,16,0,6.29);ctx.fill();}
  ctx.restore();
 }
 function loop(now){
