@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.furrytips.online/about.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles/history-of-browser-games.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles/how-to-reach-2048-tile.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles/minesweeper-patterns.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles/reaction-games-flappy-breakout.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles/snake-high-scores.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/articles/why-short-puzzle-sessions.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/about.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles/history-of-browser-games.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles/how-to-reach-2048-tile.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles/minesweeper-patterns.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles/reaction-games-flappy-breakout.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles/snake-high-scores.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/articles/why-short-puzzle-sessions.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/categories.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/categories/action.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/categories/arcade.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -17,7 +17,7 @@
   <url><loc>https://www.furrytips.online/categories/racing.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/categories/sports.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/categories/word.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/contact.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/contact.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/dmca.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/faq.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/games/anagram.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -526,14 +526,14 @@
   <url><loc>https://www.furrytips.online/games/xw9.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.furrytips.online/games/zombietap.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.furrytips.online/guides.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/breakout.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/flappy.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/g2048.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/memory.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/mine.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/snake.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/ttt.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.furrytips.online/guides/which-game-first.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/breakout.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/flappy.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/g2048.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/memory.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/mine.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/snake.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/ttt.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.furrytips.online/guides/which-game-first.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/how-to-play.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.furrytips.online/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.furrytips.online/privacy.html</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -564,4 +564,14 @@
   <url><loc>https://www.furrytips.online/articles/free-mobile-browser-games-no-download.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.furrytips.online/articles/how-this-site-works.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.furrytips.online/articles/best-games-for-short-breaks.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/tic-tac-toe-strategy-never-lose.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/chess-puzzles-for-beginners.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/best-two-player-browser-games.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/card-games-in-your-browser-guide.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/geography-quiz-games-learn-countries.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/tower-defense-browser-games-guide.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/idle-and-clicker-games-explained.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/platformer-games-browser-guide.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/how-to-choose-a-game-for-your-mood.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.furrytips.online/articles/browser-games-on-chromebook-school-guide.html</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
